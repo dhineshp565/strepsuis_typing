@@ -1,7 +1,8 @@
 # Streptococcus suis whole genome assembly and typing pipeline
 
 
-Pipeline for whole-genome assembly and analysis of Streptococcus suis. Works only for Oxford Nanopore reads. Status: This repository is no longer actively maintained. The pipeline has been integrated as a module into [bugpipe](https://github.com/dhineshp565/bugpipe). Please use [bugpipe](https://github.com/dhineshp565/bugpipe) for current updates and support.
+Pipeline for whole-genome assembly and analysis of Streptococcus suis. Works only for Oxford Nanopore reads. 
+* Status: This repository is no longer actively maintained. The pipeline has been integrated as a module into [bugpipe](https://github.com/dhineshp565/bugpipe). Please use [bugpipe](https://github.com/dhineshp565/bugpipe) for current updates and support.
 
 
 ## Pipeline is based on this paper
