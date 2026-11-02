@@ -1,7 +1,7 @@
 # Streptococcus suis whole genome assembly and typing pipeline
 
 
-Pipeline for whole genome assembly and analysis of Streptococccus suis. Works only for Oxford Nanopore reads
+Pipeline for whole-genome assembly and analysis of Streptococcus suis. Works only for Oxford Nanopore reads. Status: This repository is no longer actively maintained. The pipeline has been integrated as a module into [bugpipe](https://github.com/dhineshp565/bugpipe). Please use [bugpipe](https://github.com/dhineshp565/bugpipe) for current updates and support.
 
 
 ## Pipeline is based on this paper
@@ -10,17 +10,17 @@ Athey, T.B.T., Teatero, S., Lacouture, S. et al. Determining Streptococcus suis 
  
 
 ### Usage
-Requires input directory containg sub-directories with the fastq files and output directory. Outputs several intermediate files with a html report with AMR,MLST,Serotyping and virulence factors found in the sample.
+Requires an input directory containing subdirectories with the FASTQ files and an output directory. Outputs several intermediate files with an HTML report with AMR, MLST, Serotyping and virulence factors found in the sample.
 ```
-nextflow run main.nf --input sampleslist.csv --outdir Results_mannheimia_2 -profile docker --trim_barcodes
+nextflow run main.nf --input samples/ --outdir Results -profile docker --trim_barcodes
 ```
 ```
 Parameters:
 
---input		Input directory containg sub-sirectories with fastq files
+--input		Input directory containing subdirectories with fastq files
 --out_dir	Output directory
 optional
---trim_barcodes barcode and adapter trimming using porechop
+--trim_barcodes barcode and adapter trimming using Porechop
 ```
 ### Dependencies
 * nextflow
@@ -28,7 +28,7 @@ optional
 * wsl2
 ### Software and references used
 * dragonflye (https://github.com/rpetit3/dragonflye)
-* Database for serotyping and virulence typing was constrcuted using sequences from https://github.com/streplab/SsuisSerotyping_pipeline 
+* Database for serotyping and virulence typing was constructed using sequences from https://github.com/streplab/SsuisSerotyping_pipeline 
 * porechop (https://github.com/rrwick/Porechop)
 * minimap2 (Li, H. (2018). Minimap2: pairwise alignment for nucleotide sequences. Bioinformatics, 34:3094-3100. doi:10.1093/bioinformatics/bty191)
 * abricate (https://github.com/tseemann/abricate)
